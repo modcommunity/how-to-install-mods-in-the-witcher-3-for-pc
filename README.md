@@ -4,7 +4,7 @@ With that said, we've included instructions for using [Vortex](https://www.nexus
 
 This guide is focused on **Windows**, but users using Linux and running The Witcher 3 through **Steam Proton** and/or **Wine** should be able to use many of the steps listed below without any issues!
 
-[**View Guide On TMC (Recommended Due To Better Formatting)**](https://blog.moddingcommunity.com/how-to-install-mods-for-the-witcher-3/)
+[**View Guide On TMC (Recommended Due To Better Formatting)**](https://moddingcommunity.com/blog/how-to-install-mods-for-the-witcher-3/)
 
 ## Table Of Contents
 * [Requirements](#requirements)
