@@ -16,6 +16,7 @@ This guide is focused on **Windows**, but users using Linux and running The Witc
     * [Using Vortex (Mod Manager)](#using-vortex-mod-manager)
     * [Manual Mod Installation (Advanced)](#manual-mod-installation-advanced)
     * [Testing Your Mods](#testing-your-mods)
+    * [Installing With The GameSpice App](#installing-with-the-gamespice-app)
 * [Useful Tools](#useful-tools)
     - [Script Merger](#script-merger)
     - [REDkit](#redkit)
@@ -278,6 +279,37 @@ If nothing changed, work through the following.
 * Does the mod actually support your game version? Check for the **Next-Gen Update Compatible** tag if you're on `4.0+`.
 * Are you launching the same version (DX11 vs DX12) the mod expects?
 * Is **Enable mods** turned on in the [REDLauncher](#redlauncher)?
+
+### Installing With The GameSpice App
+[**GameSpice**](https://gamespice.net) is our **open source** gaming platform for games, mods, servers and addons, and the [GameSpice App](https://gamespice.net/app) is its desktop home. Its source is on [GitHub](https://github.com/gamespice-platform/app) under GPL-3.0.
+
+**WARNING** - The GameSpice App is **experimental and only partially tested**. The Witcher 3 is in its supported list, but none of the per-game mod deployments are verified yet. Use it alongside the tools above rather than instead of them, and keep the backup from earlier in this guide.
+
+Install it:
+
+* **Linux**: `curl -fsSL https://gamespice.net/install.sh | sh` (no root needed).
+* **Windows**: `setup.exe` or `setup.msi` from the [releases page](https://github.com/gamespice-platform/app/releases). The portable build does not register the launcher or the `gs://` link handler.
+* **macOS**: the `.dmg` from the same releases page.
+
+1. Download the mod with the **Manual** button on [Nexus Mods](https://www.nexusmods.com/witcher3) in your browser. The app does not download from Nexus Mods itself.
+2. Open the app, add **The Witcher 3** and point it at the game folder.
+3. **Import** the archive by dragging it onto the app window or using the import dialog. It is unpacked into its own folder under `Mods`.
+
+![Importing a mod archive in the GameSpice App](https://raw.githubusercontent.com/modcommunity/how-to-install-mods-in-the-witcher-3-for-pc/main/images/gamespice-import-mod.webp)
+
+4. Enable, disable and reorder your imported mods from the mods list. Check the deployed folder name still starts with `mod`, as explained in [Manual Mod Installation](#manual-mod-installation-advanced).
+
+![Imported mods in the GameSpice App](https://raw.githubusercontent.com/modcommunity/how-to-install-mods-in-the-witcher-3-for-pc/main/images/gamespice-local-mods.webp)
+
+5. Use **sandboxes** for separate mod sets. Switching does not re-download anything.
+
+![Sandboxes in the GameSpice App](https://raw.githubusercontent.com/modcommunity/how-to-install-mods-in-the-witcher-3-for-pc/main/images/gamespice-sandboxes.webp)
+
+6. Already using Vortex? The app can **adopt** mods already in your `Mods` folder and read Vortex's library.
+
+![Adopting existing mods in the GameSpice App](https://raw.githubusercontent.com/modcommunity/how-to-install-mods-in-the-witcher-3-for-pc/main/images/gamespice-adopt.webp)
+
+The app does not run Script Merger or enable the in-game mods toggle for you, so keep using them as described in this guide. Do not let Vortex and the app both manage the same install. If something deploys to the wrong folder, [report it](https://github.com/gamespice-platform/app/issues). That is the most useful feedback the project can get right now.
 
 ## Useful Tools
 ### Script Merger
